@@ -258,14 +258,17 @@ h1,h2,h3,h4,.brand strong,.hero h2,.section-head h3{
 
 
 /* PARTY POPPER CELEBRATION */
-.party-celebrate-button{
- position:fixed;left:274px;bottom:22px;z-index:14;display:flex;align-items:center;gap:9px;
- padding:12px 17px;border:1px solid #d6bd7a;border-radius:999px;
+.celebrate-actions{
+ position:fixed;left:274px;bottom:22px;z-index:14;display:flex;gap:10px;flex-wrap:wrap
+}
+.celebrate-option{
+ display:flex;align-items:center;gap:8px;padding:12px 16px;border:1px solid #d6bd7a;border-radius:999px;
  background:linear-gradient(135deg,#173b2b,#2b6945);color:#fff;
  box-shadow:0 10px 28px #102d2340;font-size:12px;font-weight:800;letter-spacing:.2px;
  transition:transform .2s,box-shadow .2s
 }
-.party-celebrate-button:hover{transform:translateY(-3px);box-shadow:0 14px 32px #102d2355}
+.celebrate-option:hover{transform:translateY(-3px);box-shadow:0 14px 32px #102d2355}
+.celebrate-option.greeting{background:linear-gradient(135deg,#f1dfb0,#c8a45b);color:#173b2b}
 .party-particle{
  position:fixed;z-index:99;pointer-events:none;user-select:none;
  font-size:clamp(19px,2.5vw,32px);filter:drop-shadow(0 3px 5px #a7863a44);
@@ -323,8 +326,8 @@ h1,h2,h3,h4,.brand strong,.hero h2,.section-head h3{
  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s
 }
 .thank-you-toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:760px){.party-celebrate-button{left:14px;bottom:14px;padding:11px 13px;font-size:11px}}
-@media(prefers-reduced-motion:reduce){.party-particle{animation-duration:.8s}.party-celebrate-button{transition:none}}
+@media(max-width:760px){.celebrate-actions{left:12px;right:12px;bottom:12px;gap:7px}.celebrate-option{padding:10px 12px;font-size:10px;gap:6px}}
+@media(prefers-reduced-motion:reduce){.party-particle{animation-duration:.8s}.celebrate-option{transition:none}}
 </style>
 </head>
 <body>
@@ -505,17 +508,18 @@ function calculateProfit(){let c=Number($('cost').value),i=Number($('income').va
 })();
 
 
-// Party Popper: a small confetti burst, gentle chime and thank-you message.
+// Two independent celebration options: paper sparkle and farmer greeting.
 document.addEventListener('DOMContentLoaded',function(){
- const button=document.getElementById('partyCelebrateButton');
+ const sparkleButton=document.getElementById('paperSparkleButton');
+ const greetingButton=document.getElementById('farmerGreetingButton');
  const scene=document.getElementById('thankYouScene');
  const closeButton=document.getElementById('thankYouClose');
- if(!button||!scene||!closeButton)return;
+ if(!sparkleButton||!greetingButton||!scene||!closeButton)return;
  function closeScene(){scene.classList.remove('show');}
  closeButton.addEventListener('click',closeScene);
  scene.addEventListener('click',function(event){if(event.target===scene)closeScene();});
  document.addEventListener('keydown',function(event){if(event.key==='Escape')closeScene();});
- let audioContext;
+ let audioContext,sceneTimer;
  function playSoftChime(){
    try{
      const AudioCtx=window.AudioContext||window.webkitAudioContext;
@@ -524,8 +528,7 @@ document.addEventListener('DOMContentLoaded',function(){
      if(audioContext.state==='suspended')audioContext.resume();
      const now=audioContext.currentTime;
      [659.25,783.99,987.77].forEach((frequency,index)=>{
-       const oscillator=audioContext.createOscillator();
-       const gain=audioContext.createGain();
+       const oscillator=audioContext.createOscillator(),gain=audioContext.createGain();
        oscillator.type='sine';
        oscillator.frequency.setValueAtTime(frequency,now+index*.12);
        gain.gain.setValueAtTime(.0001,now+index*.12);
@@ -536,9 +539,8 @@ document.addEventListener('DOMContentLoaded',function(){
      });
    }catch(_){}
  }
- let sceneTimer;
- button.addEventListener('click',function(){
-   const symbols=['🎉','🎊','✨','✦','🎉','🎈'];
+ sparkleButton.addEventListener('click',function(){
+   const symbols=['✨','✦','🎊','🎉','💫','✧','🎈'];
    const count=window.matchMedia('(max-width: 760px)').matches?24:38;
    for(let i=0;i<count;i++){
      const particle=document.createElement('span');
@@ -555,16 +557,19 @@ document.addEventListener('DOMContentLoaded',function(){
      window.setTimeout(()=>particle.remove(),2400);
    }
    playSoftChime();
+   sparkleButton.setAttribute('aria-label','Paper sparkle celebration played');
+ });
+ greetingButton.addEventListener('click',function(){
    scene.classList.add('show');
    clearTimeout(sceneTimer);
    sceneTimer=window.setTimeout(closeScene,6000);
-   button.setAttribute('aria-label','Party popper celebration played. Thank you!');
  });
-});
+});</script>
 
-</script>
-
-<button class="party-celebrate-button" id="partyCelebrateButton" type="button" aria-label="Celebrate with a party popper">🎉 <span>Celebrate</span> <span aria-hidden="true">✦</span></button>
+<div class="celebrate-actions" aria-label="Celebration options">
+ <button class="celebrate-option" id="paperSparkleButton" type="button" aria-label="Play paper sparkle">✨ <span>Paper Sparkle</span></button>
+ <button class="celebrate-option greeting" id="farmerGreetingButton" type="button" aria-label="Show farmer greeting">👩‍🌾 <span>Farmer Greeting</span></button>
+</div>
 <div class="thank-you-scene" id="thankYouScene" role="dialog" aria-modal="true" aria-labelledby="thankYouHeading">
  <div class="thank-you-card">
   <button class="thank-you-close" id="thankYouClose" type="button" aria-label="Close thank-you message">×</button>
