@@ -466,8 +466,8 @@ function calculateProfit(){let c=Number($('cost').value),i=Number($('income').va
 })();
 
 
-// Harvest Sparkle: celebrate with floating wheat, rice and golden sparkles.
-(function(){
+// Harvest Sparkle: wait until the button markup exists before attaching its click handler.
+document.addEventListener('DOMContentLoaded',function(){
  const button=document.getElementById('harvestSparkleButton');
  if(!button)return;
  const symbols=['🌾','🌾','🍚','✨','✦','🌾','🍚','✧'];
@@ -490,7 +490,7 @@ function calculateProfit(){let c=Number($('cost').value),i=Number($('income').va
    button.setAttribute('aria-label','Harvest sparkle celebration played');
    window.setTimeout(()=>button.setAttribute('aria-label','Celebrate the harvest with sparkling wheat and rice'),1200);
  });
-})();
+});
 
 </script>
 
