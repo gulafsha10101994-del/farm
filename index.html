@@ -329,38 +329,6 @@ h1,h2,h3,h4,.brand strong,.hero h2,.section-head h3{
 @media(max-width:760px){.celebrate-actions{left:12px;right:12px;bottom:12px;gap:7px}.celebrate-option{padding:10px 12px;font-size:10px;gap:6px}}
 @media(prefers-reduced-motion:reduce){.party-particle{animation-duration:.8s}.celebrate-option{transition:none}}
 
-/* INTERESTING CORNER — immersive wheat field experience */
-.interesting-section{margin:30px 0 12px;padding:24px;background:linear-gradient(145deg,#fffdf6,#f3f0e3);border:1px solid #dfd2ae;border-radius:22px;box-shadow:0 14px 34px #233d2a12;scroll-margin-top:22px}
-.interesting-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:17px}
-.interesting-kicker{font:800 9px/1.4 Arial,sans-serif;letter-spacing:2px;color:#9a793b}
-.interesting-heading h2{font:700 27px Georgia,serif;color:#254b35;margin:7px 0}
-.interesting-heading p{font-size:12px;line-height:1.6;color:#6c7c6d;margin:0;max-width:590px}
-.field-season{white-space:nowrap;border:1px solid #d8c38d;border-radius:30px;padding:9px 12px;color:#80652f;font:800 9px Arial,sans-serif;letter-spacing:1px;background:#faf5e5}
-.wheat-field{height:370px;position:relative;overflow:hidden;border-radius:17px;border:1px solid #d6c28f;background:linear-gradient(180deg,#80c5e5 0%,#b9e0e9 43%,#e8d68a 44%,#bd9a4d 100%);isolation:isolate}
-.field-sun{position:absolute;width:65px;height:65px;right:13%;top:12%;border-radius:50%;background:#ffe9a1;box-shadow:0 0 42px 13px #fff0b0aa}
-.field-cloud{position:absolute;width:100px;height:24px;background:#fff9e8;border-radius:30px;opacity:.8;filter:drop-shadow(0 5px 5px #426b7820)}
-.field-cloud:before,.field-cloud:after{content:"";position:absolute;background:inherit;border-radius:50%}
-.field-cloud:before{width:38px;height:38px;left:18px;top:-17px}.field-cloud:after{width:48px;height:48px;right:15px;top:-25px}
-.cloud-one{left:15%;top:17%}.cloud-two{left:53%;top:27%;transform:scale(.7)}
-.field-hills{position:absolute;left:-5%;right:-5%;height:125px;bottom:35%;background:linear-gradient(160deg,transparent 0 18%,#67965b 19% 48%,transparent 49%),linear-gradient(20deg,transparent 0 20%,#7da65e 21% 58%,transparent 59%);background-size:58% 100%,65% 100%;background-position:left bottom,right bottom;background-repeat:no-repeat}
-.field-distant-crops{position:absolute;inset:53% 0 0;background:linear-gradient(180deg,#9d9b48 0%,#c2a34d 28%,#d4b35d 100%);clip-path:polygon(0 8%,100% 0,100% 100%,0 100%)}
-.field-wheat{position:absolute;inset:49% -3% -5%;background:repeating-linear-gradient(78deg,transparent 0 13px,#8e7134 14px 16px,transparent 17px 27px),repeating-linear-gradient(102deg,transparent 0 20px,#f2d47a 21px 23px,transparent 24px 36px),linear-gradient(180deg,#b89545,#d4ae57 65%,#99743b);transform:perspective(250px) rotateX(-4deg);transform-origin:bottom;animation:wheatSway 5s ease-in-out infinite alternate}
-.field-wheat:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(82deg,transparent 0 25px,#f8df91 26px 29px,transparent 30px 48px);opacity:.75}
-.field-wheat:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(85deg,transparent 0 37px,#80622e 38px 40px,transparent 41px 54px);opacity:.65}
-.field-caption{position:absolute;z-index:2;left:6%;top:12%;max-width:440px;color:#fff;text-shadow:0 2px 9px #183b2b80}
-.field-caption span{font:800 9px Arial,sans-serif;letter-spacing:2px;color:#fff2c8}
-.field-caption strong{display:block;font:700 clamp(22px,3vw,36px) Georgia,serif;margin:9px 0}
-.field-caption small{font:12px Arial,sans-serif;color:#fff9e8}
-.field-feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:15px}
-.field-feature{display:flex;gap:12px;align-items:flex-start;background:#fffefa;border:1px solid #e8dfca;border-radius:13px;padding:14px}
-.field-feature>span{font-size:24px}.field-feature b{font:700 14px Georgia,serif;color:#31543b}.field-feature p{font-size:10px;line-height:1.6;color:#738073;margin:5px 0 0}
-.field-footer{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:14px;padding:14px 16px;background:#eef3e6;border-radius:13px}
-.field-footer b{font:700 13px Georgia,serif;color:#31543b}.field-footer p{font-size:10px;color:#6f7e70;margin:4px 0 0;line-height:1.5}
-.field-fact{display:none;margin:10px 0 0;padding:12px 14px;border-left:3px solid #b89a55;background:#fbf6e8;color:#5e633f;border-radius:8px;font-size:11px;line-height:1.5}
-.field-fact.show{display:block}
-@keyframes wheatSway{from{transform:perspective(250px) rotateX(-4deg) skewX(-.4deg)}to{transform:perspective(250px) rotateX(-4deg) skewX(.5deg)}}
-@media(max-width:760px){.interesting-section{padding:15px;margin-top:22px}.interesting-heading{align-items:flex-start;flex-direction:column}.interesting-heading h2{font-size:23px}.field-season{font-size:8px}.wheat-field{height:310px}.field-caption{top:10%;left:5%;max-width:80%}.field-sun{width:48px;height:48px}.field-feature-grid{grid-template-columns:1fr}.field-footer{align-items:flex-start;flex-direction:column}.field-footer button{width:100%}}
-@media(prefers-reduced-motion:reduce){.field-wheat{animation:none}}
 </style>
 </head>
 <body>
@@ -375,7 +343,470 @@ h1,h2,h3,h4,.brand strong,.hero h2,.section-head h3{
   <a href="#weather"><span class="ico">☀️</span>Weather & Irrigation</a>
   <a href="#market"><span class="ico">₹</span>Mandi Prices</a>
   <a href="#tools"><span class="ico">🚜</span>Farm Tools</a>
-  <a href="#interesting"><span class="ico">🌾</span>Interesting Corner</a>
+  
+ </nav>
+ <div class="nav-label">COMMUNITY</div>
+ <nav class="nav">
+  <a href="#schemes"><span class="ico">🏛️</span>Govt. Schemes</a>
+  <a href="#community"><span class="ico">👨‍🌾</span>Farmer Community</a>
+ </nav>
+ <div class="sidebar-bottom"><b>🌱 Farming tip</b>Healthy soil is the foundation of a healthy harvest. Test your soil regularly and apply nutrients based on recommendations.</div>
+</aside>
+<main class="main" id="dashboard">
+ <div class="maker-credit"><span class="maker-line"></span><span class="maker-label">PRESENTED BY</span><strong>ZIKRA ZAHEER ANSARI</strong><span class="maker-line"></span></div>
+ <div class="topbar"><div class="crumb"><button class="mobile-menu" id="menuBtn">☰</button>Workspace / <b>Dashboard</b></div><div class="top-actions"><div class="date-pill" id="today">📅 Today</div><div class="profile"><span class="avatar">👨‍🌾</span><span>My Farm</span>⌄</div></div></div>
+ <div class="welcome"><div><div class="eyebrow">YOUR SMART FARMING COMPANION</div><h1>Good morning, Farmer! 👋</h1><p>Here's what's happening on your farm today.</p><p class="brand-tagline">Smart Farming, Better Harvests. 💚</p></div><button class="primary" onclick="openModal('farmModal')">＋ Add your crop</button></div>
+ <section class="hero"><div class="hero-content"><div class="tag">FARM SMARTER. GROW STRONGER.</div><h2>Your farm's potential, all in one place.</h2><p>Make informed decisions with crop insights, weather updates and practical farming tools.</p><button onclick="document.querySelector('#myfarm').scrollIntoView({behavior:'smooth'})">EXPLORE MY FARM →</button></div><div class="hero-art">🌾</div></section>
+ <div class="stats">
+  <div class="stat"><div class="stat-top"><span class="stat-icon">🌱</span><span class="trend">↗ Growing</span></div><h2 id="cropCount">3</h2><p>Active crops</p></div>
+  <div class="stat"><div class="stat-top"><span class="stat-icon">📐</span><span class="trend">Farm overview</span></div><h2>5.5 <small style="font-size:12px;color:#6c7d72">acres</small></h2><p>Total farm area · sample data</p></div>
+  <div class="stat"><div class="stat-top"><span class="stat-icon">💧</span><span class="trend">Good</span></div><h2>72%</h2><p>Soil moisture · sample data</p></div>
+  <div class="stat"><div class="stat-top"><span class="stat-icon">₹</span><span class="trend">This season</span></div><h2>₹24,500</h2><p>Estimated profit · sample data</p></div>
+ </div>
+ <div class="section-head" id="weather"><h3>Weather & field conditions</h3><a href="#" onclick="showInfo('Weather updates','Connect a trusted weather API to show live local forecasts, rainfall alerts and field-level conditions.');return false">View details ↗</a></div>
+ <div class="content-grid">
+  <section class="panel"><b style="font-size:13px">Today's weather</b><div class="weather-panel"><div class="weather-main"><span class="sun">🌤️</span><div><div class="temp">28°C</div><small>Partly cloudy · Demo weather</small></div></div><div class="weather-details"><div><b>62%</b><small>Humidity</small></div><div><b>12 km/h</b><small>Wind</small></div><div><b>10%</b><small>Rain chance</small></div></div></div><div class="note">Demo values only. Add a weather service/API for live location-based forecasts.</div></section>
+  <section class="panel"><b style="font-size:13px">Farm health snapshot</b><div style="display:flex;align-items:center;gap:15px;margin-top:17px"><div style="font-size:38px">🌳</div><div><b style="font-size:14px">Looking positive!</b><p style="font-size:11px;color:var(--muted);margin:4px 0 0">Keep monitoring moisture and crop growth.</p></div></div><div class="progress" style="margin-top:16px"><span style="width:78%"></span></div><div class="note">General sample indicator — not a real crop diagnosis.</div></section>
+ </div>
+ <div class="section-head" id="myfarm"><h3>My farm & crop progress</h3><a href="#" onclick="openModal('farmModal');return false">＋ Add crop</a></div>
+ <section class="panel" id="cropList">
+  <div class="crop-row"><div class="crop-emoji">🌾</div><div class="crop-info"><b>Wheat</b><small>Growing stage · Field A</small><div class="progress"><span style="width:68%"></span></div></div><span class="crop-percent">68%</span></div>
+  <div class="crop-row"><div class="crop-emoji">🌱</div><div class="crop-info"><b>Mustard</b><small>Vegetative stage · Field B</small><div class="progress"><span style="width:42%"></span></div></div><span class="crop-percent">42%</span></div>
+  <div class="crop-row"><div class="crop-emoji">🌽</div><div class="crop-info"><b>Maize</b><small>Early growth · Field C</small><div class="progress"><span style="width:25%"></span></div></div><span class="crop-percent">25%</span></div>
+ </section>
+ <div class="section-head" id="cropcare"><h3>Smart farming tools</h3><a href="#tools">Explore all tools ↗</a></div>
+ <div class="quick-grid" id="tools">
+  <div class="feature" onclick="openModal('diseaseModal')"><div class="f-icon">🔎</div><b>Plant & flower identifier</b><small>Take a photo to discover the plant name and details.</small></div>
+  <div class="feature" onclick="openModal('fertModal')"><div class="f-icon">🧪</div><b>Fertilizer guide</b><small>Explore nutrient guidance by crop and soil.</small></div>
+  <div class="feature" onclick="openModal('irrigationModal')"><div class="f-icon">💧</div><b>Irrigation planner</b><small>Plan watering with soil and weather in mind.</small></div>
+  <div class="feature" onclick="openModal('expenseModal')"><div class="f-icon">🧮</div><b>Cost & profit calculator</b><small>Estimate your season's costs and returns.</small></div>
+  <div class="feature" onclick="showInfo('Crop calendar','A full crop calendar can show sowing, irrigation, nutrient, weeding and harvesting reminders based on your region and crop variety.')"><div class="f-icon">🗓️</div><b>Crop calendar</b><small>Seasonal activities and timely reminders.</small></div>
+  <div class="feature" onclick="showInfo('Soil health guide','Use a recent soil test report to understand pH, organic carbon and nutrient levels. Follow local agricultural expert recommendations.')"><div class="f-icon">🪴</div><b>Soil health guide</b><small>Understand soil condition and nutrients.</small></div>
+  <div class="feature" onclick="showInfo('Equipment rental','A future marketplace can help farmers discover nearby tractors, harvesters and other equipment for rent.')"><div class="f-icon">🚜</div><b>Equipment rental</b><small>Find and rent useful farm machinery.</small></div>
+  <div class="feature" onclick="showInfo('Voice farming assistant','A multilingual voice assistant can answer common farming questions in Hindi, English and regional languages.')"><div class="f-icon">🎙️</div><b>Voice assistant</b><small>Farming help in your preferred language.</small></div>
+ </div>
+ <div class="section-head" id="market"><h3>Rajasthan mandi rates</h3><a href="https://agmarknet.gov.in/" target="_blank" rel="noopener">Official AGMARKNET ↗</a></div>
+ <section class="panel">
+  <p style="font-size:11px;color:var(--muted);line-height:1.6;margin:0">Compare recent reported wholesale prices from Rajasthan markets. Select a district and crop to narrow the list.</p>
+  <div class="market-controls"><select id="marketCity" aria-label="Filter by city"><option value="all">All markets / cities</option><option value="Banswara">Banswara</option><option value="Udaipur">Udaipur</option><option value="Jaipur">Jaipur</option><option value="Kota">Kota</option><option value="Pratapgarh">Pratapgarh</option></select><select id="marketCrop" aria-label="Filter by crop"><option value="all">All crops</option><option>Wheat</option><option>Maize</option><option>Mustard</option><option>Soyabean</option><option>Bajra</option><option>Guar seed</option><option>Onion</option><option>Ajwain</option></select></div>
+  <div class="market-meta"><span class="market-chip">₹ / quintal (100 kg)</span><span class="market-chip">Modal = commonly reported price</span><span class="market-chip">Latest checked: 16 Dec 2026</span></div>
+  <div class="table-wrap"><table class="prices" id="mandiTable"><thead><tr><th>CROP</th><th>MARKET / CITY</th><th>MODAL PRICE</th><th>MIN–MAX</th><th>ARRIVAL DATE</th></tr></thead><tbody>
+   <tr data-city="Banswara" data-crop="all"><td colspan="5">Banswara — no recent verified crop-wise quote was available in the sources checked. Please check the official feed for the latest local rate.</td></tr>
+   <tr data-city="Udaipur" data-crop="Maize"><td>Maize</td><td>Udaipur Grain APMC</td><td>₹2,700</td><td>₹2,700–₹2,700</td><td>15 Dec 2026</td></tr>
+   <tr data-city="Udaipur" data-crop="Wheat"><td>Wheat</td><td>Udaipur Grain APMC</td><td>₹2,800</td><td>₹2,800–₹2,800</td><td>15 Dec 2026</td></tr>
+   <tr data-city="Udaipur" data-crop="Soyabean"><td>Soyabean</td><td>Udaipur Grain APMC</td><td>₹7,150</td><td>₹7,150–₹7,150</td><td>15 Dec 2026</td></tr>
+   <tr data-city="Jaipur" data-crop="Bajra"><td>Bajra</td><td>Bassi APMC, Jaipur</td><td>₹2,550</td><td>₹2,470–₹2,630</td><td>16 Dec 2026</td></tr>
+   <tr data-city="Jaipur" data-crop="Guar seed"><td>Guar seed</td><td>Bassi APMC, Jaipur</td><td>₹7,405</td><td>—</td><td>16 Dec 2026</td></tr>
+   <tr data-city="Jaipur" data-crop="Onion"><td>Onion</td><td>Bassi APMC, Jaipur</td><td>₹3,000</td><td>—</td><td>16 Dec 2026</td></tr>
+   <tr data-city="Kota" data-crop="Wheat"><td>Wheat</td><td>Kota APMC</td><td>₹2,950</td><td>₹2,950–₹2,950</td><td>16 Dec 2026</td></tr>
+   <tr data-city="Kota" data-crop="Mustard"><td>Mustard</td><td>Kota APMC</td><td>₹8,800</td><td>₹8,800–₹8,800</td><td>16 Dec 2026</td></tr>
+   <tr data-city="Kota" data-crop="Soyabean"><td>Soyabean</td><td>Kota APMC</td><td>₹7,250</td><td>₹7,250–₹7,250</td><td>16 Dec 2026</td></tr>
+   <tr data-city="Kota" data-crop="Maize"><td>Maize</td><td>Kota APMC</td><td>₹2,650</td><td>₹2,650–₹2,650</td><td>16 Dec 2026</td></tr>
+   <tr data-city="Pratapgarh" data-crop="Wheat"><td>Wheat</td><td>Pratapgarh APMC</td><td>₹2,931</td><td>₹2,795–₹3,127</td><td>16 Dec 2026</td></tr>
+   <tr data-city="Pratapgarh" data-crop="Maize"><td>Maize</td><td>Pratapgarh APMC</td><td>₹2,686</td><td>₹2,600–₹2,773</td><td>16 Dec 2026</td></tr>
+   <tr data-city="Pratapgarh" data-crop="Mustard"><td>Mustard</td><td>Pratapgarh APMC</td><td>₹8,024</td><td>₹7,899–₹8,150</td><td>16 Dec 2026</td></tr>
+   <tr data-city="Pratapgarh" data-crop="Ajwain"><td>Ajwain</td><td>Pratapgarh APMC</td><td>₹22,500</td><td>₹11,600–₹24,000</td><td>16 Dec 2026</td></tr>
+  </tbody></table></div><div class="market-empty" id="marketEmpty">No matching report in this snapshot. Try another crop or check the latest official AGMARKNET feed. Banswara prices are not replaced with another district's prices.</div>
+  <div class="note">Source reports are based on AGMARKNET data feeds via data.gov.in and market-rate reports. Dates differ by market. These are historical reported wholesale quotes, not guaranteed selling prices; actual rates depend on quality, variety, arrivals and local negotiation. Banswara is intentionally shown without an invented number where a verified local quote was not available.</div>
+  <div class="note"><a href="https://data.gov.in/catalog/current-daily-price-various-commodities-various-markets-mandi" target="_blank" rel="noopener">Government of India mandi-price dataset ↗</a> · <a href="https://agmarknet.gov.in/" target="_blank" rel="noopener">Check latest AGMARKNET rates ↗</a></div>
+ </section>
+ <div class="section-head" id="schemes"><h3>Latest farmer schemes & digital services</h3><a href="https://agriwelfare.gov.in/" target="_blank" rel="noopener">Agriculture Ministry ↗</a></div>
+ <section class="panel">
+  <p style="font-size:11px;color:var(--muted);line-height:1.6;margin:0">Explore recently launched farmer services and major support programmes. Eligibility, application windows and benefits can change, so confirm details on the official portal before applying.</p>
+  <div class="scheme-grid">
+   <article class="scheme-card"><span class="scheme-tag">NEW DIGITAL SERVICE · 2026</span><h4>🇮🇳 Bharat-VISTAAR</h4><p>AI-powered, multilingual farmer information platform for crop advice, weather, mandi prices, pest alerts, soil guidance and access to selected central schemes. Phase 1 launched in February 2026; phone/IVRS access is available in Hindi and English.</p><p><b>Farmer helpline:</b> 155261</p><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239788&lang=1&reg=3" target="_blank" rel="noopener">Read official launch details ↗</a></article>
+   <article class="scheme-card"><span class="scheme-tag">NEW PORTAL · OCT 2026</span><h4>📱 Agri Welfare Portal</h4><p>A single mobile-friendly gateway announced for agriculture ministry schemes, subsidies, rules and digital services, with easier access to eligibility, applications and benefit tracking where available.</p><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2325129&lang=1&reg=1" target="_blank" rel="noopener">Read government announcement ↗</a></article>
+   <article class="scheme-card"><span class="scheme-tag">CROP INSURANCE</span><h4>🌧️ Pradhan Mantri Fasal Bima Yojana</h4><p>Crop insurance support for eligible notified crops and areas against specified non-preventable risks. Enrolment dates and premium details depend on the season and state notification.</p><a href="https://pmfby.gov.in/" target="_blank" rel="noopener">Official PMFBY portal ↗</a></article>
+   <article class="scheme-card"><span class="scheme-tag">INCOME SUPPORT</span><h4>🌱 PM-KISAN</h4><p>Income-support programme for eligible landholding farmer families, subject to scheme rules, land records and exclusions. Farmers can check beneficiary status and e-KYC requirements online.</p><a href="https://pmkisan.gov.in/" target="_blank" rel="noopener">Official PM-KISAN portal ↗</a></article>
+   <article class="scheme-card"><span class="scheme-tag">RAJASTHAN · STATE SCHEME</span><h4>🌾 Mukhyamantri Krishak Saathi Sahayata Yojana</h4><p>Rajasthan agriculture-marketing support scheme listed in the state scheme directory. Check the current rules, eligible applicants and assistance process with the state department/mandi office.</p><a href="https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/performance-dashboard/State_Schemes_Notified_Under_Aadhaar_Act.html" target="_blank" rel="noopener">Rajasthan official scheme directory ↗</a></article>
+   <article class="scheme-card"><span class="scheme-tag">RAJASTHAN · ORGANIC INPUTS</span><h4>♻️ Goverdhan Jaivik Urvark Yojana</h4><p>Listed in Rajasthan's state scheme directory under the Agriculture Marketing Board. Ask the relevant state office for current eligibility, approved activities and application availability.</p><a href="https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/performance-dashboard/State_Schemes_Notified_Under_Aadhaar_Act.html" target="_blank" rel="noopener">Rajasthan official scheme directory ↗</a></article>
+  </div>
+  <div class="scheme-footnote">FARMBUDDY is an independent information website, not a government portal. It does not submit applications or guarantee eligibility. Never pay an unofficial agent or share OTPs/passwords; use official government channels.</div>
+ </section>
+ <div class="content-grid" style="margin-top:15px">
+  <section class="panel" id="community"><b style="font-size:13px">👨‍🌾 Farmer community</b><p style="font-size:11px;color:var(--muted);line-height:1.6">Share experiences, ask questions and learn from other farmers.</p><button class="primary" onclick="showInfo('Farmer community','A community area can include crop discussion groups, local Q&A, expert sessions and helpful farming tips.')">Visit community</button></section>
+  <section class="panel"><b style="font-size:13px">📚 Need help understanding a scheme?</b><p style="font-size:11px;color:var(--muted);line-height:1.6">Use VANI for a simple explanation, then confirm eligibility and application status through the official department.</p><button class="primary" onclick="document.getElementById('vaniLaunch').click()">Ask VANI</button></section>
+ </div>
+ <section class="interesting-section" id="interesting" aria-labelledby="interestingTitle">
+  <div class="interesting-heading">
+   <div><span class="interesting-kicker">A LITTLE ESCAPE TO THE COUNTRYSIDE</span><h2 id="interestingTitle">🌾 The Interesting Corner</h2><p>Take a peaceful walk through a field of golden wheat and discover the journey from seed to harvest.</p></div>
+   <span class="field-season">FIELD EXPERIENCE · WHEAT</span>
+  </div>
+  <div class="wheat-field" role="img" aria-label="A wide golden wheat field under a bright blue sky, with distant green hills and gently waving wheat stalks">
+   <div class="field-sun"></div><div class="field-cloud cloud-one"></div><div class="field-cloud cloud-two"></div>
+   <div class="field-hills"></div><div class="field-distant-crops"></div><div class="field-wheat"></div>
+   <div class="field-caption"><span>WELCOME TO THE GOLDEN FIELDS</span><strong>Every harvest begins with a little seed.</strong><small>Feel the calm of the countryside.</small></div>
+  </div>
+  <div class="field-feature-grid">
+   <article class="field-feature"><span>🌱</span><div><b>From seed to sprout</b><p>Wheat begins its journey when a healthy seed gets the right moisture, soil and care.</p></div></article>
+   <article class="field-feature"><span>🌾</span><div><b>Growing together</b><p>As the crop grows, farmers keep an eye on weeds, water, nutrients and changing weather.</p></div></article>
+   <article class="field-feature"><span>🚜</span><div><b>Harvest time</b><p>Harvest when the crop is mature and dry, following local agricultural guidance.</p></div></article>
+  </div>
+  <div class="field-footer"><div><b>Did you know?</b><p>A wheat field changes color as the crop matures—from fresh green to a beautiful golden shade.</p></div><button class="primary" type="button" id="fieldExploreButton">✨ Discover a field fact</button></div>
+  <p class="field-fact" id="fieldFact" aria-live="polite">Tap “Discover a field fact” for a little farming surprise.</p>
+ </section>
+ <div class="footer">© 2026 FARMBUDDY · Smart Farming, Better Harvests. 💚</div>
+</main>
+</div>
+
+<button class="vani-launch" id="vaniLaunch" aria-label="Open VANI farming assistant"><span class="vani-orb">🎙️</span><span>Ask VANI</span></button>
+<section class="vani-panel" id="vaniPanel" aria-label="VANI farming assistant">
+ <div class="vani-head"><div class="vani-avatar">🌾</div><div><strong>VANI · FARMBUDDY AI</strong><small>Your voice-powered farming companion</small></div><button class="vani-close" id="vaniClose" aria-label="Close assistant">✕</button></div>
+ <div class="vani-body"><div class="vani-status"><span class="vani-dot" id="vaniDot"></span><span id="vaniStatus">Ready when you are</span></div>
+ <div class="vani-message" id="vaniMessage">Hello! I'm VANI. Tap “Enable microphone” once, then say <b>“Hi VANI”</b> to wake me up. Ask who created FarmBuddy or what the website does. You can also type a question below.</div>
+ <div class="vani-controls"><button class="vani-enable" id="vaniEnable">🎙 Enable microphone</button><button id="vaniStop">Stop listening</button></div>
+ <div class="vani-text"><input id="vaniInput" placeholder="Ask about crops, soil, irrigation…"><button id="vaniSend">Send</button></div>
+ <div class="vani-hint">Voice recognition depends on browser support and microphone permission. For best results, use Chrome and allow microphone access. Say “Hi VANI” to wake me up. Ask “Who is the maker of this website?” or “What is this website about?”</div>
+ </div>
+</section>
+
+<div class="modal-backdrop" id="farmModal"><div class="modal"><div class="modal-head"><h3>＋ Add a crop to My Farm</h3><button class="close" onclick="closeModal('farmModal')">✕</button></div><p>Keep track of the crops growing in your fields.</p><div class="field"><label>Crop name</label><input id="newCrop" placeholder="e.g. Chickpea"></div><div class="field"><label>Field / plot name</label><input id="newField" placeholder="e.g. Field D"></div><button class="primary" onclick="addCrop()">Add crop</button><div class="result" id="farmResult"></div></div></div>
+<div class="modal-backdrop" id="diseaseModal"><div class="modal plant-modal"><div class="modal-head"><h3>🌿 Plant & flower identifier</h3><button class="close" onclick="closeModal('diseaseModal')">✕</button></div><p>Take a photo or upload one. FARMBUDDY will compare it with the iNaturalist plant-identification service and show likely matches. Use a clear photo of one plant, including leaves or flowers.</p><div class="camera-box"><video id="plantVideo" autoplay playsinline muted></video><canvas id="plantCanvas" hidden></canvas><img id="plantPreview" alt="Selected plant photo preview" hidden></div><div class="camera-actions"><button class="primary" id="startCamera">📷 Open camera</button><button class="camera-secondary" id="capturePlant" disabled>Capture photo</button><button class="camera-secondary" idtml>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FarmBuddy — Smart Farming, Better Harvests. A refined smart-farming dashboard created by Zikra Zaheer Ansari.">
+<title>FARMBUDDY | Smart Farming, Better Harvests.</title>
+<style>
+:root{--green:#1f6b43;--deep:#123d2a;--lime:#b8df75;--cream:#f7f8f1;--ink:#183328;--muted:#6c7d72;--line:#e4eadf;--white:#fff;--orange:#e99a43}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.app{display:flex;min-height:100vh}.sidebar{width:250px;background:var(--deep);color:#eaf4e9;padding:25px 17px;position:fixed;inset:0 auto 0 0;display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:10px;padding:0 10px 30px}.brand-mark{width:39px;height:39px;border-radius:13px;background:var(--lime);display:grid;place-items:center;color:var(--deep);font-size:23px}.brand strong{font-size:19px;letter-spacing:1.4px}.brand small{display:block;color:#a9c9b2;font-size:10px;letter-spacing:2px;margin-top:2px}.nav-label{font-size:10px;letter-spacing:1.8px;color:#91b19a;padding:13px 12px 8px}.nav a{display:flex;gap:13px;align-items:center;text-decoration:none;color:#c9ddce;padding:12px;border-radius:11px;font-size:13px;margin:3px 0;transition:.2s}.nav a:hover,.nav a.active{background:#28583d;color:#fff}.nav .ico{width:20px;text-align:center;font-size:17px}.sidebar-bottom{margin-top:auto;background:#214b35;border:1px solid #376448;padding:15px;border-radius:15px;font-size:12px;color:#d4e7d7}.sidebar-bottom b{display:block;color:#fff;margin-bottom:5px}.main{margin-left:250px;width:calc(100% - 250px);padding:28px 36px 50px;max-width:1600px}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:27px}.crumb{font-size:12px;color:var(--muted)}.crumb b{color:var(--green)}.top-actions{display:flex;align-items:center;gap:12px}.date-pill,.profile{background:#fff;border:1px solid var(--line);padding:9px 13px;border-radius:12px;font-size:12px}.profile{display:flex;align-items:center;gap:9px}.avatar{width:29px;height:29px;border-radius:50%;background:#e4f0d8;display:grid;place-items:center}.welcome{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:23px}.eyebrow{font-size:11px;color:var(--green);font-weight:800;letter-spacing:1.7px;text-transform:uppercase}.welcome h1{font-size:30px;margin:7px 0 6px;letter-spacing:-.8px}.welcome p{margin:0;color:var(--muted);font-size:13px}.primary{background:var(--green);color:#fff;border:0;padding:12px 17px;border-radius:11px;font-size:12px;font-weight:700;box-shadow:0 5px 12px #1f6b4320}.primary:hover{background:#185536}.hero{background:linear-gradient(110deg,#194c32 0%,#2e754b 62%,#6b9d55 100%);border-radius:20px;padding:25px 28px;color:#fff;display:flex;justify-content:space-between;align-items:center;overflow:hidden;position:relative;min-height:175px}.hero:after{content:"🌿";font-size:145px;position:absolute;right:8%;bottom:-38px;opacity:.17;transform:rotate(-20deg)}.hero-content{position:relative;z-index:1;max-width:520px}.hero .tag{font-size:10px;letter-spacing:1.6px;color:#d3edbd;font-weight:800}.hero h2{font-size:24px;margin:9px 0 7px}.hero p{font-size:12px;color:#d8e9dc;line-height:1.6;margin:0 0 16px}.hero button{background:var(--lime);color:#183d2b;border:0;border-radius:9px;padding:10px 14px;font-size:11px;font-weight:800}.hero-art{font-size:75px;z-index:1;margin-right:8%;filter:drop-shadow(0 12px 15px #123d2a55)}.section-head{display:flex;justify-content:space-between;align-items:center;margin:27px 0 13px}.section-head h3{font-size:15px;margin:0}.section-head a{color:var(--green);font-size:11px;text-decoration:none;font-weight:700}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}.stat,.panel,.feature{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px}.stat-top{display:flex;justify-content:space-between;align-items:center}.stat-icon{width:34px;height:34px;border-radius:11px;background:#edf5e9;display:grid;place-items:center;font-size:17px}.trend{font-size:10px;color:var(--green);background:#edf7eb;padding:5px 7px;border-radius:20px}.stat h2{font-size:23px;margin:13px 0 3px}.stat p{font-size:11px;color:var(--muted);margin:0}.content-grid{display:grid;grid-template-columns:1.45fr 1fr;gap:15px}.weather-panel{display:flex;justify-content:space-between;align-items:center;background:#f0f6e9;border-radius:13px;padding:16px;margin-top:13px}.weather-main{display:flex;align-items:center;gap:13px}.sun{font-size:39px}.temp{font-size:29px;font-weight:800}.weather-main small,.weather-details small{display:block;color:var(--muted);font-size:10px}.weather-details{display:flex;gap:20px}.weather-details b{display:block;font-size:12px;margin-bottom:3px}.crop-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.crop-row:last-child{border:0}.crop-emoji{width:39px;height:39px;background:#eff5e9;border-radius:12px;display:grid;place-items:center;font-size:20px}.crop-info{flex:1}.crop-info b{display:block;font-size:12px}.crop-info small{font-size:10px;color:var(--muted)}.progress{height:6px;background:#edf1e9;border-radius:9px;margin-top:7px;overflow:hidden}.progress span{display:block;height:100%;background:#77a957;border-radius:9px}.crop-percent{font-size:11px;font-weight:800;color:var(--green)}.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.feature{padding:16px;transition:.2s;cursor:pointer}.feature:hover{transform:translateY(-3px);box-shadow:0 10px 22px #193d2510}.feature .f-icon{font-size:23px}.feature b{display:block;font-size:12px;margin:10px 0 4px}.feature small{color:var(--muted);font-size:10px;line-height:1.4;display:block}.table-wrap{overflow:auto}.prices{width:100%;border-collapse:collapse;font-size:11px;margin-top:8px}.prices th{text-align:left;color:var(--muted);font-weight:600;padding:10px 8px;border-bottom:1px solid var(--line)}.prices td{padding:12px 8px;border-bottom:1px solid #f0f2ed}.up{color:var(--green);font-weight:700}.note{font-size:10px;color:var(--muted);margin-top:9px}.footer{padding:30px 0 5px;text-align:center;color:#8b998e;font-size:10px}.modal-backdrop{position:fixed;inset:0;background:#10271dcc;display:none;place-items:center;padding:18px;z-index:20}.modal-backdrop.show{display:grid}.modal{background:#fff;border-radius:18px;padding:23px;width:min(480px,100%);box-shadow:0 20px 70px #0003}.modal-head{display:flex;justify-content:space-between;align-items:center}.modal h3{margin:0;font-size:17px}.close{border:0;background:#f0f3ed;border-radius:9px;width:30px;height:30px}.modal p{font-size:12px;color:var(--muted);line-height:1.6}.field{margin:13px 0}.field label{display:block;font-size:11px;font-weight:700;margin-bottom:6px}.field input,.field select{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:#fbfcf9;font-size:12px}.result{background:#eff6e9;padding:13px;border-radius:11px;font-size:12px;line-height:1.6;margin-top:12px;display:none}.mobile-menu{display:none}
+@media(max-width:1050px){.main{padding:24px}.stats{grid-template-columns:repeat(2,1fr)}.quick-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.sidebar{width:250px;transform:translateX(-100%);transition:.25s}.sidebar.open{transform:translateX(0)}.main{margin:0;width:100%;padding:18px 15px 35px}.mobile-menu{display:inline-grid;place-items:center;border:1px solid var(--line);background:#fff;border-radius:10px;width:37px;height:37px;margin-right:8px}.topbar{margin-bottom:20px}.top-actions .date-pill{display:none}.welcome{align-items:flex-start;gap:10px}.welcome h1{font-size:24px}.welcome .primary{padding:10px;font-size:10px}.hero{padding:21px;min-height:160px}.hero h2{font-size:20px}.hero-art{font-size:48px;margin-right:0}.content-grid{grid-template-columns:1fr}.weather-details{gap:10px}.stats{gap:9px}.stat{padding:13px}.stat h2{font-size:20px}.quick-grid{gap:9px}.section-head{margin-top:22px}}
+
+/* ROYAL FARMBUDDY EDITION */
+:root{--green:#24543d;--deep:#102d23;--lime:#d5b66a;--cream:#f5f3ec;--ink:#1b3027;--muted:#718078;--line:#e7e1d2;--orange:#c99d50}
+body{background:linear-gradient(135deg,#f7f5ef,#f1f4ed);font-family:Inter,"Segoe UI",system-ui,sans-serif;letter-spacing:.05px}
+.sidebar{background:linear-gradient(180deg,#102b22 0%,#183e2d 100%);box-shadow:8px 0 28px #102d2315;border-right:1px solid #b99b5a33}
+.brand-mark{background:linear-gradient(135deg,#f2d99a,#bd984b);color:#173728;box-shadow:0 5px 16px #0002}
+.brand strong{letter-spacing:2px}.brand small{color:#d3bd87;letter-spacing:2.4px}
+.nav-label{color:#c6ad75}.nav a{border:1px solid transparent;transition:all .2s}.nav a:hover,.nav a.active{background:linear-gradient(90deg,#315b43,#244b37);border-color:#c7a75f55;box-shadow:inset 3px 0 #d5b66a;color:#fff}
+.sidebar-bottom{background:#1c4532;border-color:#b99b5a55}.main{padding-top:30px}.welcome h1{font-weight:750;letter-spacing:-1.1px}.eyebrow{color:#997536;letter-spacing:2px}
+.hero{background:radial-gradient(circle at 82% 15%,#527b4b 0,#315f40 28%,#173e2d 75%);border:1px solid #c7a75f66;box-shadow:0 16px 34px #173e2d20}.hero:after{color:#e7d19b}.hero .tag{color:#e8d39f}.hero button{background:linear-gradient(135deg,#f1d99c,#c7a257);color:#173728;box-shadow:0 5px 15px #0002}
+.primary{background:linear-gradient(135deg,#2c6847,#1d4d35);border:1px solid #c9aa65;color:#fff;box-shadow:0 6px 15px #1b4d3520}.primary:hover{background:#153e2b}.stat,.panel,.feature{border-color:#e5dfd0;box-shadow:0 7px 22px #243d2b08}.stat{transition:transform .2s,box-shadow .2s}.stat:hover{transform:translateY(-2px);box-shadow:0 12px 25px #243d2b12}.stat-icon,.crop-emoji{background:#f3efdf}.trend{background:#f4f0e4;color:#78602d}.progress span{background:linear-gradient(90deg,#4e865c,#b6a05b)}.weather-panel{background:linear-gradient(120deg,#f1f4e8,#f7f1df)}.section-head h3{font-size:15px;letter-spacing:.1px}.section-head a{color:#8b6b2e}.feature{cursor:pointer}.feature:hover{border-color:#c6a45d;box-shadow:0 12px 25px #243d2b12}.modal{border:1px solid #d8c89e;box-shadow:0 24px 75px #061b1266}.modal .primary{margin-top:3px}.date-pill,.profile{box-shadow:0 3px 12px #263d2a08}.footer{color:#899187}
+/* VANI voice assistant */
+.vani-launch{position:fixed;right:25px;bottom:24px;z-index:15;border:1px solid #e2c77e;background:linear-gradient(135deg,#173d2c,#285d40);color:#fff;border-radius:18px;padding:12px 16px;display:flex;align-items:center;gap:10px;box-shadow:0 12px 28px #102d2350;font-weight:750;font-size:12px}
+.vani-launch .vani-orb{width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,#f3dfa8,#c39a4b);display:grid;place-items:center;color:#173728;font-size:19px}
+.vani-panel{position:fixed;right:25px;bottom:88px;width:min(360px,calc(100vw - 30px));background:#fff;border:1px solid #d8c89e;border-radius:20px;box-shadow:0 22px 70px #102d2340;z-index:16;overflow:hidden;display:none}
+.vani-panel.show{display:block}.vani-head{background:linear-gradient(120deg,#143b2a,#2e6745);color:#fff;padding:17px;display:flex;align-items:center;gap:11px}.vani-avatar{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#f3dfa8,#c39a4b);display:grid;place-items:center;color:#173728;font-size:23px}.vani-head strong{display:block;font-size:14px}.vani-head small{color:#d7e6d9;font-size:10px}.vani-close{margin-left:auto;border:0;background:#ffffff20;color:#fff;border-radius:8px;width:29px;height:29px}.vani-body{padding:16px}.vani-status{display:flex;align-items:center;gap:7px;font-size:11px;color:#66776d;margin-bottom:12px}.vani-dot{width:8px;height:8px;border-radius:50%;background:#9ca99e}.vani-dot.live{background:#56a96b;box-shadow:0 0 0 4px #56a96b20}.vani-message{background:#f3f5ed;border:1px solid #e7ebdf;border-radius:13px;padding:12px;font-size:12px;line-height:1.55;color:#30463a;min-height:65px}.vani-controls{display:flex;gap:8px;margin-top:12px}.vani-controls button{flex:1;border:1px solid #d8dfd2;border-radius:10px;padding:10px 8px;font-size:11px;font-weight:700;background:#fff;color:#244d36}.vani-controls .vani-enable{background:#24543d;color:#fff;border-color:#24543d}.vani-hint{font-size:10px;color:#7a887e;line-height:1.5;margin-top:10px}.vani-text{display:flex;gap:7px;margin-top:11px}.vani-text input{min-width:0;flex:1;border:1px solid #dfe5d9;border-radius:10px;padding:10px;font-size:11px}.vani-text button{border:0;border-radius:10px;background:#d7bd7b;color:#193a2a;padding:0 13px;font-weight:800}
+@media(max-width:760px){.vani-launch{right:14px;bottom:14px}.vani-panel{right:14px;bottom:78px}.hero{box-shadow:0 10px 22px #173e2d20}}
+
+
+.plant-modal{max-height:92vh;overflow:auto}.camera-box{background:#102d23;border-radius:13px;min-height:170px;display:grid;place-items:center;overflow:hidden;margin:12px 0}.camera-box video,.camera-box img{width:100%;max-height:260px;object-fit:contain}.camera-box video:not([src]){background:#102d23}.camera-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.camera-secondary{background:#f2f0e8;border:1px solid #dfd7c4;color:#284334;border-radius:10px;padding:10px 12px;font-size:12px;font-weight:700}.camera-secondary:disabled{opacity:.45;cursor:not-allowed}.identify-btn{width:100%;margin:5px 0}.plant-result{white-space:pre-wrap}.plant-result img{width:100%;max-height:180px;object-fit:contain;border-radius:9px;margin:7px 0}.plant-result a{color:#24543d;font-weight:700}.plant-note{font-size:10px;color:var(--muted);line-height:1.5;margin-top:9px}
+
+
+/* MARKET + SCHEME DIRECTORY */
+.market-controls{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.market-controls select{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fbfcf9;color:var(--ink);font-size:12px;min-width:150px}.market-meta{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.market-chip{font-size:10px;padding:6px 9px;border-radius:20px;background:#f5f1e5;color:#765d2d;border:1px solid #e9dfc7}.market-empty{display:none;padding:13px;background:#fbf7ed;border:1px solid #eadfc6;border-radius:11px;color:#725b31;font-size:12px;line-height:1.55;margin-top:10px}.scheme-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:14px}.scheme-card{border:1px solid var(--line);border-radius:14px;padding:15px;background:linear-gradient(145deg,#fff,#fbfaf5)}.scheme-card .scheme-tag{display:inline-block;background:#edf4e9;color:#2d6344;border-radius:20px;padding:5px 8px;font-size:9px;font-weight:800;letter-spacing:.5px}.scheme-card h4{font-size:13px;margin:10px 0 6px}.scheme-card p{font-size:11px;line-height:1.6;color:var(--muted);margin:0 0 9px}.scheme-card a{font-size:11px;color:var(--green);font-weight:800;text-decoration:none}.scheme-card a:hover{text-decoration:underline}.scheme-footnote{font-size:10px;color:var(--muted);line-height:1.6;margin-top:12px}
+@media(max-width:760px){.scheme-grid{grid-template-columns:1fr}.market-controls select{flex:1;min-width:130px}}
+
+
+/* NATURAL GREEN THEME — forest green + fresh leaf green */
+:root{
+  --green:#286443;
+  --deep:#123b2b;
+  --lime:#a8d878;
+  --cream:#edf5e9;
+  --ink:#183b2b;
+  --muted:#607969;
+  --line:#d6e6d5;
+  --orange:#c99d50;
+}
+body{
+  background:linear-gradient(135deg,#eaf4e7 0%,#f2f8ef 48%,#e2efdf 100%);
+  color:#183b2b;
+}
+.sidebar{
+  background:linear-gradient(180deg,#0d3325 0%,#174b32 58%,#1d5839 100%);
+  border-right:1px solid #8fbd8b55;
+}
+.nav-label{color:#a8d4a5}
+.nav a{color:#d8ead9}
+.nav a:hover,.nav a.active{
+  background:linear-gradient(90deg,#286443,#347b4b);
+  border-color:#a8d87866;
+  box-shadow:inset 3px 0 #a8d878;
+}
+.sidebar-bottom{
+  background:#1d5839;
+  border-color:#8fbd8b66;
+}
+.main{background:transparent}
+.hero{
+  background:radial-gradient(circle at 84% 12%,#79ad63 0%,#39794b 30%,#174b32 78%);
+  border:1px solid #a8d87888;
+}
+.hero .tag{color:#d9f0c9}
+.hero button{
+  background:linear-gradient(135deg,#c5e99a,#91c968);
+  color:#143d2a;
+}
+.primary{
+  background:linear-gradient(135deg,#347b4b,#205b3a);
+  border:1px solid #8fbd8b;
+}
+.primary:hover{background:#174b32}
+.stat,.panel,.feature{
+  background:rgba(250,255,248,.94);
+  border-color:#d4e6d1;
+  box-shadow:0 7px 22px #174b3210;
+}
+.stat-icon,.avatar,.crop-emoji{background:#e0f0d9}
+.trend{color:#286443;background:#e4f3df}
+.weather-panel{background:linear-gradient(135deg,#e0f0d9,#edf7e9)}
+.progress{background:#dcebd8}
+.progress span{background:linear-gradient(90deg,#8bc96b,#3f8950)}
+.feature:hover{box-shadow:0 10px 24px #174b3218}
+.prices td{border-bottom-color:#e5efe2}
+.modal{background:#fafff7;border-color:#c9dfc5}
+.field input,.field select,.market-controls select{
+  background:#f6fbf3;border-color:#d4e6d1;
+}
+.result{background:#e8f4e3}
+.vani-panel{background:#fafff7;border-color:#b9d5b5}
+.vani-head{background:linear-gradient(120deg,#123b2b,#347b4b)}
+.vani-message{background:#eaf4e7;border-color:#d5e6d1;color:#244b35}
+.vani-controls button{border-color:#c9dfc5;color:#205b3a}
+.vani-controls .vani-enable{background:#286443;color:#fff}
+.vani-text input{border-color:#c9dfc5;background:#f8fcf6}
+.vani-text button{background:#a8d878;color:#153d2a}
+.camera-box{background:#123b2b}
+.camera-secondary{background:#e8f3e4;border-color:#c9dfc5;color:#205b3a}
+.scheme-card{background:linear-gradient(145deg,#fbfff9,#edf6e9);border-color:#d4e6d1}
+.scheme-card .scheme-tag{background:#e1f1db;color:#286443}
+.market-chip{background:#edf6e8;color:#326342;border-color:#d4e6d1}
+.market-empty{background:#f2f8ee;border-color:#d4e6d1;color:#426348}
+.footer{color:#718a78}
+
+
+.brand-tagline{font-weight:750!important;color:#286443!important;letter-spacing:.15px;margin-top:7px!important}
+
+/* FINAL ROYAL EDITION — refined forest, antique gold & ivory */
+:root{
+  --green:#28543d;
+  --deep:#102d23;
+  --lime:#d6bd7a;
+  --cream:#f3f0e6;
+  --ink:#20352b;
+  --muted:#718075;
+  --line:#e5dece;
+  --white:#fffdf7;
+  --orange:#b98d45;
+}
+html{background:#f3f0e6}
+body{
+  background:
+    radial-gradient(ellipse at 88% 0%,rgba(214,189,122,.13),transparent 34%),
+    linear-gradient(135deg,#f6f3ea 0%,#eeefe5 52%,#f7f4eb 100%);
+  color:#20352b;
+  font-family:"Aptos","Segoe UI",Arial,sans-serif;
+  letter-spacing:.08px;
+}
+h1,h2,h3,h4,.brand strong,.hero h2,.section-head h3{
+  font-family:Georgia,"Times New Roman",serif;
+}
+.sidebar{
+  background:linear-gradient(165deg,#0b241c 0%,#123b2b 54%,#1b4933 100%);
+  border-right:1px solid rgba(214,189,122,.38);
+  box-shadow:10px 0 32px rgba(15,42,30,.13);
+}
+.brand-mark{
+  background:linear-gradient(145deg,#f0dfad,#bd9852);
+  color:#183727;
+  border:1px solid rgba(255,255,255,.3);
+  box-shadow:0 5px 18px rgba(0,0,0,.2);
+}
+.brand strong{font-family:Georgia,"Times New Roman",serif;letter-spacing:2.1px}
+.brand small{color:#d9c58e;letter-spacing:2.1px}
+.nav-label{color:#d0b979}
+.nav a{color:#e0e9df;border:1px solid transparent}
+.nav a:hover,.nav a.active{
+  background:linear-gradient(90deg,#2c5a40,#214a35);
+  border-color:rgba(214,189,122,.4);
+  box-shadow:inset 3px 0 #d6bd7a;
+}
+.sidebar-bottom{
+  background:linear-gradient(145deg,#1b4933,#153b2b);
+  border-color:rgba(214,189,122,.42);
+}
+.main{background:transparent}
+.maker-credit{
+  display:flex;align-items:center;justify-content:center;gap:14px;
+  margin:0 0 24px;padding:15px 20px;
+  background:linear-gradient(115deg,#fffdf7 0%,#f4ecd8 48%,#fffdf7 100%);
+  border:1px solid #c5a45e;border-radius:15px;
+  box-shadow:0 8px 24px rgba(34,54,39,.09),inset 0 1px 0 #fff;
+  color:#6f5a2e;text-align:center;position:relative;overflow:hidden;
+}
+.maker-credit:before{
+  content:"";position:absolute;inset:0 auto 0 0;width:5px;
+  background:linear-gradient(180deg,#e5d19a,#a9853f);
+}
+.maker-credit strong{
+  display:inline-block;padding:9px 16px;border-radius:9px;
+  color:#fff9e9;background:linear-gradient(135deg,#173c2a,#2b6041);
+  border:1px solid #c5a45e;
+  box-shadow:0 4px 12px rgba(23,60,42,.2);
+  font-family:"Palatino Linotype",Palatino,Georgia,serif;
+  font-size:15px;line-height:1.2;letter-spacing:2px;font-weight:800;
+  text-shadow:0 1px 1px rgba(0,0,0,.2);
+}
+.maker-label{
+  font-family:"Aptos","Segoe UI",sans-serif;
+  font-size:10px;letter-spacing:2.4px;font-weight:800;color:#80612a;
+}
+.maker-line{height:1px;width:clamp(18px,8vw,76px);background:linear-gradient(90deg,transparent,#b9954e)}
+.crumb{color:#788478}
+.crumb b,.eyebrow{color:#8c6b31}
+.welcome h1{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:-.65px;color:#173a2a}
+.welcome p{color:#718075}
+.brand-tagline{color:#8c6b31!important}
+.hero{
+  background:
+    radial-gradient(circle at 82% 12%,rgba(190,164,98,.36),transparent 25%),
+    linear-gradient(112deg,#102d23 0%,#1b4b34 58%,#315c3e 100%);
+  border:1px solid #b99a57;
+  box-shadow:0 16px 35px rgba(16,45,35,.16);
+}
+.hero .tag{color:#e2ce9b}
+.hero h2{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:.1px}
+.hero button{
+  background:linear-gradient(135deg,#f0dfad,#c5a45e);
+  color:#183727;border:1px solid #e7d29a;
+}
+.primary{
+  background:linear-gradient(135deg,#2c6747,#173f2c);
+  border:1px solid #b99a57;
+  box-shadow:0 6px 16px rgba(20,61,42,.15);
+}
+.primary:hover{background:#102d23}
+.stat,.panel,.feature{
+  background:rgba(255,253,247,.96);
+  border:1px solid #e3dbc8;
+  box-shadow:0 7px 22px rgba(34,54,39,.055);
+}
+.stat h2{font-family:Georgia,"Times New Roman",serif;color:#173a2a}
+.stat-icon,.avatar,.crop-emoji{background:#f0ead9}
+.trend{color:#6f592c;background:#f3eddd;border:1px solid #e8dcc0}
+.weather-panel{background:linear-gradient(135deg,#eee9d8,#f7f4e9);border:1px solid #e5dcc7}
+.progress{background:#e8e4d7}
+.progress span{background:linear-gradient(90deg,#6c9b66,#c4a45d)}
+.feature:hover{box-shadow:0 12px 26px rgba(34,54,39,.11);border-color:#cdb77f}
+.section-head h3{color:#1c3b2b}
+.section-head a,.scheme-card a{color:#80632e}
+.prices th{color:#746b59}
+.prices td{border-bottom-color:#eee8db}
+.modal{background:#fffdf7;border:1px solid #d9c99f}
+.field input,.field select,.market-controls select{background:#fbfaf4;border-color:#e1d8c5}
+.result{background:#f1f1e5}
+.vani-panel{background:#fffdf7;border-color:#cdb77f;box-shadow:0 18px 50px rgba(16,45,35,.2)}
+.vani-head{background:linear-gradient(110deg,#102d23,#28543d)}
+.vani-message{background:#f3f0e6;border-color:#e4dcc9;color:#263d30}
+.vani-controls button{border-color:#dfd5bd;color:#28543d}
+.vani-controls .vani-enable{background:#28543d;color:#fff;border-color:#b99a57}
+.vani-text input{background:#fbfaf4;border-color:#dfd5bd}
+.vani-text button{background:#d6bd7a;color:#183727}
+.camera-box{background:#102d23}
+.camera-secondary{background:#f2eee2;border-color:#dfd5bd;color:#28543d}
+.scheme-card{background:linear-gradient(145deg,#fffdf7,#f3f0e6);border-color:#e2dac8}
+.scheme-card .scheme-tag{background:#eee8d7;color:#6e582b}
+.market-chip{background:#f2eddf;color:#715b2e;border-color:#e5dac0}
+.market-empty{background:#f7f2e6;border-color:#e5dac0;color:#715b2e}
+.footer{color:#7c8377}
+@media(max-width:760px){
+  .maker-credit{gap:7px;margin-bottom:17px;padding:11px 8px;flex-wrap:wrap}
+  .maker-credit strong{font-size:12px;letter-spacing:1.25px;padding:8px 11px}
+  .maker-label{font-size:8px;letter-spacing:1.5px}
+  .maker-line{width:18px}
+}
+
+
+/* PARTY POPPER CELEBRATION */
+.celebrate-actions{
+ position:fixed;left:274px;bottom:22px;z-index:14;display:flex;gap:10px;flex-wrap:wrap
+}
+.celebrate-option{
+ display:flex;align-items:center;gap:8px;padding:12px 16px;border:1px solid #d6bd7a;border-radius:999px;
+ background:linear-gradient(135deg,#173b2b,#2b6945);color:#fff;
+ box-shadow:0 10px 28px #102d2340;font-size:12px;font-weight:800;letter-spacing:.2px;
+ transition:transform .2s,box-shadow .2s
+}
+.celebrate-option:hover{transform:translateY(-3px);box-shadow:0 14px 32px #102d2355}
+.celebrate-option.greeting{background:linear-gradient(135deg,#f1dfb0,#c8a45b);color:#173b2b}
+.party-particle{
+ position:fixed;z-index:99;pointer-events:none;user-select:none;
+ font-size:clamp(19px,2.5vw,32px);filter:drop-shadow(0 3px 5px #a7863a44);
+ animation:partyPop 1.9s cubic-bezier(.15,.7,.25,1) forwards
+}
+@keyframes partyPop{
+ 0%{opacity:0;transform:translate3d(0,12px,0) rotate(0) scale(.25)}
+ 15%{opacity:1;transform:translate3d(0,-18px,0) rotate(35deg) scale(1.15)}
+ 100%{opacity:0;transform:translate3d(var(--drift),var(--rise),0) rotate(var(--spin)) scale(.75)}
+}
+.thank-you-scene{
+ position:fixed;inset:0;z-index:120;display:flex;align-items:center;justify-content:center;
+ padding:18px;background:rgba(8,29,20,.58);backdrop-filter:blur(5px);
+ opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s
+}
+.thank-you-scene.show{opacity:1;visibility:visible}
+.thank-you-card{
+ position:relative;width:min(680px,100%);padding:28px 22px 24px;
+ border:1px solid #d6bd7a;border-radius:24px;
+ background:linear-gradient(145deg,#fffdf6,#f0f4e9);
+ box-shadow:0 24px 80px #061b1266;text-align:center;
+ transform:translateY(35px) scale(.94);transition:transform .4s cubic-bezier(.2,.8,.2,1)
+}
+.thank-you-scene.show .thank-you-card{transform:translateY(0) scale(1)}
+.thank-you-card h2{margin:0 34px 20px;color:#173b2b;font:700 clamp(19px,3vw,27px) Georgia,serif}
+.farmer-welcome{display:flex;align-items:center;justify-content:center;gap:clamp(8px,3vw,24px)}
+.farmer-character{font-size:clamp(65px,12vw,112px);line-height:1;filter:drop-shadow(0 8px 8px #183b2b20);animation:farmerArrive .65s both}
+.farmer-character.woman{animation-delay:.12s}
+@keyframes farmerArrive{from{opacity:0;transform:translateY(35px) scale(.8)}to{opacity:1;transform:translateY(0) scale(1)}}
+.thank-you-board{
+ max-width:330px;padding:clamp(14px,3vw,23px) clamp(13px,3vw,25px);
+ border:4px double #c5a45e;border-radius:12px;
+ background:linear-gradient(145deg,#fffefa,#f4ecd8);
+ box-shadow:0 8px 20px #183b2b20;color:#173b2b;
+ font:700 clamp(14px,2.5vw,21px)/1.35 Georgia,serif;
+}
+.thank-you-board small{display:block;margin-top:8px;color:#8a713a;font:600 10px/1.4 Arial,sans-serif;letter-spacing:1.4px}
+.thank-you-close{
+ position:absolute;right:12px;top:12px;width:32px;height:32px;border:0;border-radius:50%;
+ background:#e9eee4;color:#214832;font-size:18px
+}
+@media(max-width:520px){
+ .thank-you-card{padding:25px 10px 20px}
+ .farmer-welcome{gap:5px}
+ .farmer-character{font-size:clamp(48px,15vw,75px)}
+ .thank-you-board{padding:12px 8px;font-size:12px;border-width:3px}
+ .thank-you-board small{font-size:8px;letter-spacing:.7px}
+}
+@media(prefers-reduced-motion:reduce){.farmer-character{animation:none}.thank-you-card{transition:none}}
+.thank-you-toast{
+ position:fixed;left:50%;bottom:88px;transform:translate(-50%,15px);
+ z-index:100;background:linear-gradient(135deg,#123b2b,#286443);color:#fff;
+ border:1px solid #d6bd7a;border-radius:14px;padding:12px 20px;
+ box-shadow:0 12px 30px #102d2340;font:700 13px Georgia,serif;
+ opacity:0;pointer-events:none;transition:opacity .25s,transform .25s
+}
+.thank-you-toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){.celebrate-actions{left:12px;right:12px;bottom:12px;gap:7px}.celebrate-option{padding:10px 12px;font-size:10px;gap:6px}}
+@media(prefers-reduced-motion:reduce){.party-particle{animation-duration:.8s}.celebrate-option{transition:none}}
+
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+ <div class="brand"><div class="brand-mark">🌱</div><div><strong>FARMBUDDY</strong><small>SMART FARMING</small></div></div>
+ <div class="nav-label">WORKSPACE</div>
+ <nav class="nav">
+  <a class="active" href="#dashboard"><span class="ico">▦</span>Dashboard</a>
+  <a href="#myfarm"><span class="ico">🌾</span>My Farm</a>
+  <a href="#cropcare"><span class="ico">🌿</span>Crop Care</a>
+  <a href="#weather"><span class="ico">☀️</span>Weather & Irrigation</a>
+  <a href="#market"><span class="ico">₹</span>Mandi Prices</a>
+  <a href="#tools"><span class="ico">🚜</span>Farm Tools</a>
+  
  </nav>
  <div class="nav-label">COMMUNITY</div>
  <nav class="nav">
@@ -562,24 +993,6 @@ function calculateProfit(){let c=Number($('cost').value),i=Number($('income').va
 })();
 
 
-// Interesting Corner: rotate through short wheat-field facts.
-(function(){
- const button=document.getElementById('fieldExploreButton');
- const fact=document.getElementById('fieldFact');
- if(!button||!fact)return;
- const facts=[
-  'Wheat is commonly grown in cooler parts of the season. The best sowing window depends on the local climate and variety.',
-  'Healthy soil, suitable moisture and balanced nutrients all support strong wheat growth.',
-  'Farmers monitor the crop as it matures and choose harvest time based on grain maturity and local conditions.',
-  'A field can look golden near harvest, but farmers also check that the grain and straw are sufficiently dry.'
- ];
- let index=0;
- button.addEventListener('click',function(){
-  fact.textContent=facts[index];
-  fact.classList.add('show');
-  index=(index+1)%facts.length;
- });
-})();
 // Two independent celebration options: paper sparkle and farmer greeting.
 document.addEventListener('DOMContentLoaded',function(){
  const sparkleButton=document.getElementById('paperSparkleButton');
