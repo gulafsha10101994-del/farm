@@ -328,6 +328,39 @@ h1,h2,h3,h4,.brand strong,.hero h2,.section-head h3{
 .thank-you-toast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:760px){.celebrate-actions{left:12px;right:12px;bottom:12px;gap:7px}.celebrate-option{padding:10px 12px;font-size:10px;gap:6px}}
 @media(prefers-reduced-motion:reduce){.party-particle{animation-duration:.8s}.celebrate-option{transition:none}}
+
+/* INTERESTING CORNER — immersive wheat field experience */
+.interesting-section{margin:30px 0 12px;padding:24px;background:linear-gradient(145deg,#fffdf6,#f3f0e3);border:1px solid #dfd2ae;border-radius:22px;box-shadow:0 14px 34px #233d2a12;scroll-margin-top:22px}
+.interesting-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:17px}
+.interesting-kicker{font:800 9px/1.4 Arial,sans-serif;letter-spacing:2px;color:#9a793b}
+.interesting-heading h2{font:700 27px Georgia,serif;color:#254b35;margin:7px 0}
+.interesting-heading p{font-size:12px;line-height:1.6;color:#6c7c6d;margin:0;max-width:590px}
+.field-season{white-space:nowrap;border:1px solid #d8c38d;border-radius:30px;padding:9px 12px;color:#80652f;font:800 9px Arial,sans-serif;letter-spacing:1px;background:#faf5e5}
+.wheat-field{height:370px;position:relative;overflow:hidden;border-radius:17px;border:1px solid #d6c28f;background:linear-gradient(180deg,#80c5e5 0%,#b9e0e9 43%,#e8d68a 44%,#bd9a4d 100%);isolation:isolate}
+.field-sun{position:absolute;width:65px;height:65px;right:13%;top:12%;border-radius:50%;background:#ffe9a1;box-shadow:0 0 42px 13px #fff0b0aa}
+.field-cloud{position:absolute;width:100px;height:24px;background:#fff9e8;border-radius:30px;opacity:.8;filter:drop-shadow(0 5px 5px #426b7820)}
+.field-cloud:before,.field-cloud:after{content:"";position:absolute;background:inherit;border-radius:50%}
+.field-cloud:before{width:38px;height:38px;left:18px;top:-17px}.field-cloud:after{width:48px;height:48px;right:15px;top:-25px}
+.cloud-one{left:15%;top:17%}.cloud-two{left:53%;top:27%;transform:scale(.7)}
+.field-hills{position:absolute;left:-5%;right:-5%;height:125px;bottom:35%;background:linear-gradient(160deg,transparent 0 18%,#67965b 19% 48%,transparent 49%),linear-gradient(20deg,transparent 0 20%,#7da65e 21% 58%,transparent 59%);background-size:58% 100%,65% 100%;background-position:left bottom,right bottom;background-repeat:no-repeat}
+.field-distant-crops{position:absolute;inset:53% 0 0;background:linear-gradient(180deg,#9d9b48 0%,#c2a34d 28%,#d4b35d 100%);clip-path:polygon(0 8%,100% 0,100% 100%,0 100%)}
+.field-wheat{position:absolute;inset:49% -3% -5%;background:repeating-linear-gradient(78deg,transparent 0 13px,#8e7134 14px 16px,transparent 17px 27px),repeating-linear-gradient(102deg,transparent 0 20px,#f2d47a 21px 23px,transparent 24px 36px),linear-gradient(180deg,#b89545,#d4ae57 65%,#99743b);transform:perspective(250px) rotateX(-4deg);transform-origin:bottom;animation:wheatSway 5s ease-in-out infinite alternate}
+.field-wheat:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(82deg,transparent 0 25px,#f8df91 26px 29px,transparent 30px 48px);opacity:.75}
+.field-wheat:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(85deg,transparent 0 37px,#80622e 38px 40px,transparent 41px 54px);opacity:.65}
+.field-caption{position:absolute;z-index:2;left:6%;top:12%;max-width:440px;color:#fff;text-shadow:0 2px 9px #183b2b80}
+.field-caption span{font:800 9px Arial,sans-serif;letter-spacing:2px;color:#fff2c8}
+.field-caption strong{display:block;font:700 clamp(22px,3vw,36px) Georgia,serif;margin:9px 0}
+.field-caption small{font:12px Arial,sans-serif;color:#fff9e8}
+.field-feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:15px}
+.field-feature{display:flex;gap:12px;align-items:flex-start;background:#fffefa;border:1px solid #e8dfca;border-radius:13px;padding:14px}
+.field-feature>span{font-size:24px}.field-feature b{font:700 14px Georgia,serif;color:#31543b}.field-feature p{font-size:10px;line-height:1.6;color:#738073;margin:5px 0 0}
+.field-footer{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:14px;padding:14px 16px;background:#eef3e6;border-radius:13px}
+.field-footer b{font:700 13px Georgia,serif;color:#31543b}.field-footer p{font-size:10px;color:#6f7e70;margin:4px 0 0;line-height:1.5}
+.field-fact{display:none;margin:10px 0 0;padding:12px 14px;border-left:3px solid #b89a55;background:#fbf6e8;color:#5e633f;border-radius:8px;font-size:11px;line-height:1.5}
+.field-fact.show{display:block}
+@keyframes wheatSway{from{transform:perspective(250px) rotateX(-4deg) skewX(-.4deg)}to{transform:perspective(250px) rotateX(-4deg) skewX(.5deg)}}
+@media(max-width:760px){.interesting-section{padding:15px;margin-top:22px}.interesting-heading{align-items:flex-start;flex-direction:column}.interesting-heading h2{font-size:23px}.field-season{font-size:8px}.wheat-field{height:310px}.field-caption{top:10%;left:5%;max-width:80%}.field-sun{width:48px;height:48px}.field-feature-grid{grid-template-columns:1fr}.field-footer{align-items:flex-start;flex-direction:column}.field-footer button{width:100%}}
+@media(prefers-reduced-motion:reduce){.field-wheat{animation:none}}
 </style>
 </head>
 <body>
@@ -342,6 +375,7 @@ h1,h2,h3,h4,.brand strong,.hero h2,.section-head h3{
   <a href="#weather"><span class="ico">☀️</span>Weather & Irrigation</a>
   <a href="#market"><span class="ico">₹</span>Mandi Prices</a>
   <a href="#tools"><span class="ico">🚜</span>Farm Tools</a>
+  <a href="#interesting"><span class="ico">🌾</span>Interesting Corner</a>
  </nav>
  <div class="nav-label">COMMUNITY</div>
  <nav class="nav">
@@ -425,6 +459,24 @@ h1,h2,h3,h4,.brand strong,.hero h2,.section-head h3{
   <section class="panel" id="community"><b style="font-size:13px">👨‍🌾 Farmer community</b><p style="font-size:11px;color:var(--muted);line-height:1.6">Share experiences, ask questions and learn from other farmers.</p><button class="primary" onclick="showInfo('Farmer community','A community area can include crop discussion groups, local Q&A, expert sessions and helpful farming tips.')">Visit community</button></section>
   <section class="panel"><b style="font-size:13px">📚 Need help understanding a scheme?</b><p style="font-size:11px;color:var(--muted);line-height:1.6">Use VANI for a simple explanation, then confirm eligibility and application status through the official department.</p><button class="primary" onclick="document.getElementById('vaniLaunch').click()">Ask VANI</button></section>
  </div>
+ <section class="interesting-section" id="interesting" aria-labelledby="interestingTitle">
+  <div class="interesting-heading">
+   <div><span class="interesting-kicker">A LITTLE ESCAPE TO THE COUNTRYSIDE</span><h2 id="interestingTitle">🌾 The Interesting Corner</h2><p>Take a peaceful walk through a field of golden wheat and discover the journey from seed to harvest.</p></div>
+   <span class="field-season">FIELD EXPERIENCE · WHEAT</span>
+  </div>
+  <div class="wheat-field" role="img" aria-label="A wide golden wheat field under a bright blue sky, with distant green hills and gently waving wheat stalks">
+   <div class="field-sun"></div><div class="field-cloud cloud-one"></div><div class="field-cloud cloud-two"></div>
+   <div class="field-hills"></div><div class="field-distant-crops"></div><div class="field-wheat"></div>
+   <div class="field-caption"><span>WELCOME TO THE GOLDEN FIELDS</span><strong>Every harvest begins with a little seed.</strong><small>Feel the calm of the countryside.</small></div>
+  </div>
+  <div class="field-feature-grid">
+   <article class="field-feature"><span>🌱</span><div><b>From seed to sprout</b><p>Wheat begins its journey when a healthy seed gets the right moisture, soil and care.</p></div></article>
+   <article class="field-feature"><span>🌾</span><div><b>Growing together</b><p>As the crop grows, farmers keep an eye on weeds, water, nutrients and changing weather.</p></div></article>
+   <article class="field-feature"><span>🚜</span><div><b>Harvest time</b><p>Harvest when the crop is mature and dry, following local agricultural guidance.</p></div></article>
+  </div>
+  <div class="field-footer"><div><b>Did you know?</b><p>A wheat field changes color as the crop matures—from fresh green to a beautiful golden shade.</p></div><button class="primary" type="button" id="fieldExploreButton">✨ Discover a field fact</button></div>
+  <p class="field-fact" id="fieldFact" aria-live="polite">Tap “Discover a field fact” for a little farming surprise.</p>
+ </section>
  <div class="footer">© 2026 FARMBUDDY · Smart Farming, Better Harvests. 💚</div>
 </main>
 </div>
@@ -510,6 +562,24 @@ function calculateProfit(){let c=Number($('cost').value),i=Number($('income').va
 })();
 
 
+// Interesting Corner: rotate through short wheat-field facts.
+(function(){
+ const button=document.getElementById('fieldExploreButton');
+ const fact=document.getElementById('fieldFact');
+ if(!button||!fact)return;
+ const facts=[
+  'Wheat is commonly grown in cooler parts of the season. The best sowing window depends on the local climate and variety.',
+  'Healthy soil, suitable moisture and balanced nutrients all support strong wheat growth.',
+  'Farmers monitor the crop as it matures and choose harvest time based on grain maturity and local conditions.',
+  'A field can look golden near harvest, but farmers also check that the grain and straw are sufficiently dry.'
+ ];
+ let index=0;
+ button.addEventListener('click',function(){
+  fact.textContent=facts[index];
+  fact.classList.add('show');
+  index=(index+1)%facts.length;
+ });
+})();
 // Two independent celebration options: paper sparkle and farmer greeting.
 document.addEventListener('DOMContentLoaded',function(){
  const sparkleButton=document.getElementById('paperSparkleButton');
