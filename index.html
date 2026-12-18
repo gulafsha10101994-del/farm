@@ -433,10 +433,10 @@ h1,h2,h3,h4,.brand strong,.hero h2,.section-head h3{
 <section class="vani-panel" id="vaniPanel" aria-label="VANI farming assistant">
  <div class="vani-head"><div class="vani-avatar">🌾</div><div><strong>VANI · FARMBUDDY AI</strong><small>Your voice-powered farming companion</small></div><button class="vani-close" id="vaniClose" aria-label="Close assistant">✕</button></div>
  <div class="vani-body"><div class="vani-status"><span class="vani-dot" id="vaniDot"></span><span id="vaniStatus">Ready when you are</span></div>
- <div class="vani-message" id="vaniMessage">Hello! I'm VANI. Tap “Enable microphone”, then say <b>“Hi assistant”</b> to wake me up. You can also type a farming question below.</div>
+ <div class="vani-message" id="vaniMessage">Hello! I'm VANI. Tap “Enable microphone” once, then say <b>“Hi VANI”</b> to wake me up. Ask who created FarmBuddy or what the website does. You can also type a question below.</div>
  <div class="vani-controls"><button class="vani-enable" id="vaniEnable">🎙 Enable microphone</button><button id="vaniStop">Stop listening</button></div>
  <div class="vani-text"><input id="vaniInput" placeholder="Ask about crops, soil, irrigation…"><button id="vaniSend">Send</button></div>
- <div class="vani-hint">Voice recognition depends on browser support and microphone permission. For best results, use Chrome and allow microphone access. Say “Hi assistant” to activate VANI.</div>
+ <div class="vani-hint">Voice recognition depends on browser support and microphone permission. For best results, use Chrome and allow microphone access. Say “Hi VANI” to wake me up. Ask “Who is the maker of this website?” or “What is this website about?”</div>
  </div>
 </section>
 
@@ -481,8 +481,10 @@ function calculateProfit(){let c=Number($('cost').value),i=Number($('income').va
  let recognition=null,awake=false,restartAllowed=false,restartTimer=null;
  function setStatus(t,live=false){status.textContent=t;dot.classList.toggle('live',live)}
  function speak(t){if(!('speechSynthesis'in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-IN';u.rate=1;speechSynthesis.speak(u)}catch(e){}}
- function answer(q){const t=q.toLowerCase();let a;
- if(/fertili[sz]er|nutrient|urea|npk/.test(t))a='The suitable fertilizer depends on your crop, soil test and growth stage. Check your soil report and confirm the type and amount with your local agriculture officer or Krishi Vigyan Kendra.';
+ function answer(q){const t=q.toLowerCase().replace(/[^a-z0-9\\s-]/g,' ').replace(/\\s+/g,' ').trim();let a;
+ if(/\\b(who (is|are) (the )?(maker|creator|developer|designer)|who made (this|the) (website|site)|who created (this|the) (website|site)|website maker|creator of (this|the) (website|site))\\b/.test(t))a='The maker and creator of this website is Zikra Zaheer Ansari. FarmBuddy was created to make useful farming information and tools easier to explore.';
+ else if(/\\b(what (is|s) (this|farmbuddy) website (about|for)|what is farmbuddy|tell me about (this|farmbuddy)|purpose of (this|farmbuddy)|about this website|what can (this|farmbuddy) do)\\b/.test(t))a='FarmBuddy — Your Smart Farming Partner — is a farmer-focused website created by Zikra Zaheer Ansari. It brings useful farming tools and information together in one place. Farmers can explore a dashboard, keep track of crops in My Farm, use the Crop Calendar for general crop-stage planning, estimate farming costs and expected profit with the Cost & Profit Calculator, and explore plant and flower identification from a photo. The website also provides farming guidance about soil, irrigation and nutrients, Rajasthan mandi-rate information, and links to farmer schemes and official agriculture resources. Its goal is to help farmers plan their work, understand useful information and make more informed farming decisions. Information such as market rates, scheme eligibility and crop recommendations should always be checked with current official sources or local agriculture experts.';
+ else if(/fertili[sz]er|nutrient|urea|npk/.test(t))a='The suitable fertilizer depends on your crop, soil test and growth stage. Check your soil report and confirm the type and amount with your local agriculture officer or Krishi Vigyan Kendra.';
  else if(/weather|rain|temperature/.test(t))a='Live weather is not connected yet. Please check a trusted local forecast before irrigation or spraying.';
  else if(/water|irrigat|moisture/.test(t))a='Check moisture near the roots, crop stage and expected rain. Avoid watering already wet soil and follow local crop-specific guidance.';
  else if(/disease|yellow|spot|pest|leaf/.test(t))a='Use the Plant & Flower Identifier to submit a clear photo. A photo match cannot confirm a crop disease, so ask an agriculture expert before applying treatment.';
@@ -493,7 +495,7 @@ function calculateProfit(){let c=Number($('cost').value),i=Number($('income').va
  else a='I can help with crop planning, soil, fertilizer, irrigation, plant identification and mandi information. Ask one question at a time.';
  msg.textContent='You: '+q+'\n\nVANI: '+a;speak(a);return a}
  function activate(){awake=true;const a='Hello! I am VANI, your FARMBUDDY assistant. I am ready. Ask me about crops, soil, fertilizer or irrigation.';msg.textContent=a;setStatus('VANI is awake · ask your question',true);speak(a)}
- function onTranscript(raw){const t=(raw||'').trim();if(!t)return;const low=t.toLowerCase();if(!awake&&(/\b(hi|hello|hey)\s+assistant\b/.test(low)||low==='vani')){activate();return}if(awake)answer(t)}
+ function onTranscript(raw){const t=(raw||'').trim();if(!t)return;const low=t.toLowerCase();if(!awake&&(/\\b(hi|hello|hey)\\s+vani\\b/.test(low)||/\\b(hi|hello|hey)\\s+assistant\\b/.test(low)||low==='vani')){panel.classList.add('show');activate();return}if(awake)answer(t)}
  function start(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!window.isSecureContext){setStatus('Voice needs a secure HTTPS page');msg.textContent='Open this website using HTTPS (or localhost) and allow microphone access. You can still type questions.';return}if(!SR){setStatus('Voice recognition unavailable');msg.textContent='This browser does not provide speech recognition. Type your question below, or open FARMBUDDY in a supported version of Chrome.';return}restartAllowed=true;try{if(recognition){recognition.onend=null;recognition.stop()}}catch(e){}recognition=new SR();recognition.lang='en-IN';recognition.continuous=true;recognition.interimResults=false;recognition.maxAlternatives=1;
  recognition.onstart=()=>setStatus('Microphone on · say “Hi assistant”',true);
  recognition.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++){if(e.results[i].isFinal)onTranscript(e.results[i][0].transcript)}};
