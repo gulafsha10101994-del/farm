@@ -257,35 +257,35 @@ h1,h2,h3,h4,.brand strong,.hero h2,.section-head h3{
 }
 
 
-/* HARVEST SPARKLE — floating wheat and rice celebration */
-.harvest-sparkle-button{
+/* PARTY POPPER CELEBRATION */
+.party-celebrate-button{
  position:fixed;left:274px;bottom:22px;z-index:14;display:flex;align-items:center;gap:9px;
  padding:12px 17px;border:1px solid #d6bd7a;border-radius:999px;
  background:linear-gradient(135deg,#173b2b,#2b6945);color:#fff;
  box-shadow:0 10px 28px #102d2340;font-size:12px;font-weight:800;letter-spacing:.2px;
  transition:transform .2s,box-shadow .2s
 }
-.harvest-sparkle-button:hover{transform:translateY(-3px);box-shadow:0 14px 32px #102d2355}
-.harvest-sparkle-button .harvest-icon{font-size:18px}
-.harvest-particle{
+.party-celebrate-button:hover{transform:translateY(-3px);box-shadow:0 14px 32px #102d2355}
+.party-particle{
  position:fixed;z-index:99;pointer-events:none;user-select:none;
- font-size:clamp(19px,2.4vw,31px);filter:drop-shadow(0 3px 5px #a7863a44);
- animation:harvestFloat 2.8s ease-out forwards
+ font-size:clamp(19px,2.5vw,32px);filter:drop-shadow(0 3px 5px #a7863a44);
+ animation:partyPop 1.9s cubic-bezier(.15,.7,.25,1) forwards
 }
-.harvest-particle.sparkle{font-size:clamp(15px,1.8vw,23px)}
-@keyframes harvestFloat{
- 0%{opacity:0;transform:translate3d(0,24px,0) rotate(-25deg) scale(.55)}
- 12%{opacity:1}
- 72%{opacity:1}
- 100%{opacity:0;transform:translate3d(var(--drift),-115px,0) rotate(var(--spin)) scale(1.12)}
+@keyframes partyPop{
+ 0%{opacity:0;transform:translate3d(0,12px,0) rotate(0) scale(.25)}
+ 15%{opacity:1;transform:translate3d(0,-18px,0) rotate(35deg) scale(1.15)}
+ 100%{opacity:0;transform:translate3d(var(--drift),var(--rise),0) rotate(var(--spin)) scale(.75)}
 }
-@media(max-width:760px){
- .harvest-sparkle-button{left:14px;bottom:14px;padding:11px 13px;font-size:11px}
+.thank-you-toast{
+ position:fixed;left:50%;bottom:88px;transform:translate(-50%,15px);
+ z-index:100;background:linear-gradient(135deg,#123b2b,#286443);color:#fff;
+ border:1px solid #d6bd7a;border-radius:14px;padding:12px 20px;
+ box-shadow:0 12px 30px #102d2340;font:700 13px Georgia,serif;
+ opacity:0;pointer-events:none;transition:opacity .25s,transform .25s
 }
-@media(prefers-reduced-motion:reduce){
- .harvest-particle{animation-duration:1.2s}
- .harvest-sparkle-button{transition:none}
-}
+.thank-you-toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){.party-celebrate-button{left:14px;bottom:14px;padding:11px 13px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.party-particle{animation-duration:.8s}.party-celebrate-button{transition:none}}
 </style>
 </head>
 <body>
@@ -466,36 +466,61 @@ function calculateProfit(){let c=Number($('cost').value),i=Number($('income').va
 })();
 
 
-// Harvest Sparkle: wait until the button markup exists before attaching its click handler.
+// Party Popper: a small confetti burst, gentle chime and thank-you message.
 document.addEventListener('DOMContentLoaded',function(){
- const button=document.getElementById('harvestSparkleButton');
- if(!button)return;
- const symbols=['🌾','🌾','✨','✦','🌾','✧'];
+ const button=document.getElementById('partyCelebrateButton');
+ const toast=document.getElementById('thankYouToast');
+ if(!button||!toast)return;
+ let audioContext;
+ function playSoftChime(){
+   try{
+     const AudioCtx=window.AudioContext||window.webkitAudioContext;
+     if(!AudioCtx)return;
+     audioContext=audioContext||new AudioCtx();
+     if(audioContext.state==='suspended')audioContext.resume();
+     const now=audioContext.currentTime;
+     [659.25,783.99,987.77].forEach((frequency,index)=>{
+       const oscillator=audioContext.createOscillator();
+       const gain=audioContext.createGain();
+       oscillator.type='sine';
+       oscillator.frequency.setValueAtTime(frequency,now+index*.12);
+       gain.gain.setValueAtTime(.0001,now+index*.12);
+       gain.gain.exponentialRampToValueAtTime(.045,now+index*.12+.025);
+       gain.gain.exponentialRampToValueAtTime(.0001,now+index*.12+.32);
+       oscillator.connect(gain);gain.connect(audioContext.destination);
+       oscillator.start(now+index*.12);oscillator.stop(now+index*.12+.34);
+     });
+   }catch(_){}
+ }
+ let toastTimer;
  button.addEventListener('click',function(){
-   const count=window.matchMedia('(max-width: 760px)').matches?22:34;
+   const symbols=['🎉','🎊','✨','✦','🎉','🎈'];
+   const count=window.matchMedia('(max-width: 760px)').matches?24:38;
    for(let i=0;i<count;i++){
      const particle=document.createElement('span');
-     const symbol=symbols[Math.floor(Math.random()*symbols.length)];
-     particle.className='harvest-particle'+(symbol==='✨'||symbol==='✦'||symbol==='✧'?' sparkle':'');
-     particle.textContent=symbol;
+     particle.className='party-particle';
+     particle.textContent=symbols[Math.floor(Math.random()*symbols.length)];
      particle.setAttribute('aria-hidden','true');
-     particle.style.left=(3+Math.random()*94)+'vw';
-     particle.style.top=(18+Math.random()*72)+'vh';
-     particle.style.setProperty('--drift',((Math.random()-.5)*150)+'px');
-     particle.style.setProperty('--spin',((Math.random()-.5)*150)+'deg');
-     particle.style.animationDelay=(Math.random()*.55)+'s';
+     particle.style.left=(8+Math.random()*84)+'vw';
+     particle.style.top=(35+Math.random()*42)+'vh';
+     particle.style.setProperty('--drift',((Math.random()-.5)*260)+'px');
+     particle.style.setProperty('--rise',(-90-Math.random()*210)+'px');
+     particle.style.setProperty('--spin',((Math.random()-.5)*420)+'deg');
+     particle.style.animationDelay=(Math.random()*.22)+'s';
      document.body.appendChild(particle);
-     window.setTimeout(()=>particle.remove(),3500);
+     window.setTimeout(()=>particle.remove(),2400);
    }
-   button.setAttribute('aria-label','Harvest sparkle celebration played');
-   window.setTimeout(()=>button.setAttribute('aria-label','Celebrate the harvest with sparkling wheat and rice'),1200);
+   playSoftChime();
+   toast.classList.add('show');
+   clearTimeout(toastTimer);
+   toastTimer=window.setTimeout(()=>toast.classList.remove('show'),2200);
+   button.setAttribute('aria-label','Party popper celebration played. Thank you!');
  });
 });
 
 </script>
 
-<button class="harvest-sparkle-button" id="harvestSparkleButton" type="button" aria-label="Celebrate the harvest with sparkling wheat and rice">
- <span class="harvest-icon" aria-hidden="true">🌾</span><span>Harvest Sparkle</span><span aria-hidden="true">✦</span>
-</button>
+<button class="party-celebrate-button" id="partyCelebrateButton" type="button" aria-label="Celebrate with a party popper">🎉 <span>Celebrate</span> <span aria-hidden="true">✦</span></button>
+<div class="thank-you-toast" id="thankYouToast" role="status" aria-live="polite">Thank you! ✨</div>
 
 </body></html>
